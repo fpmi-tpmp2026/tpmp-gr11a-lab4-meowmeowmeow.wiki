@@ -1,6 +1,6 @@
 ## Диаграмма вариантов использования
 
-![Use Case](usecase.png)
+<img width="622" height="802" alt="Диаграмма вариантов использования drawio" src="https://github.com/user-attachments/assets/d58589c6-d194-4d2e-9521-fb3590c7ef14" />
 
 ### Описание
 
