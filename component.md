@@ -1,6 +1,6 @@
 ## Диаграмма компонентов
 
-![Component](component.png)
+<img width="641" height="81" alt="Диаграмма компонентов drawio" src="https://github.com/user-attachments/assets/37bba964-0466-40a4-b4e7-57e1f13f0280" />
 
 ### Описание
 
