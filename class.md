@@ -1,6 +1,6 @@
 ## Диаграмма классов
 
-![Class](class.png)
+<img width="471" height="471" alt="Диаграмма классов drawio" src="https://github.com/user-attachments/assets/f549430a-2599-4327-a829-f3e91051efdf" />
 
 ### Описание
 
