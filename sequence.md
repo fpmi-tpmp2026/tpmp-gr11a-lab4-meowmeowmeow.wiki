@@ -1,6 +1,6 @@
 ## Диаграммы последовательности
 
-![Sequence](sequence.png)
+<img width="281" height="301" alt="Диаграмма последовательности drawio" src="https://github.com/user-attachments/assets/2f8db976-14c7-4815-8a90-d64288bb7d6b" />
 
 ### Описание
 
