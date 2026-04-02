@@ -1,6 +1,6 @@
 ## Диаграммы деятельности
 
-![Activity](activity.png)
+<img width="371" height="411" alt="Диаграмма деятельности drawio" src="https://github.com/user-attachments/assets/fe984513-eb38-4b60-8179-133b42ad625f" />
 
 ### Описание
 
