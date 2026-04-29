@@ -1,5 +1,7 @@
 ## Диаграмма вариантов использования (Use Case Diagram)
 
+<img width="903" height="460" alt="Use giagram flower market drawio" src="https://github.com/user-attachments/assets/b307e785-c298-4249-9f47-ca523b1b2691" />
+
 ### Назначение:
 Показывает функциональные требования к системе «Цветочная оранжерея» с точки зрения пользователей.
 
