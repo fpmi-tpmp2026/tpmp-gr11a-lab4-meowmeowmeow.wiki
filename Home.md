@@ -7,3 +7,4 @@
 
 - [Дрозд Егор Павлович](Drozd_Yegor)
 - [Поварго София Дмитриевна](Povargo_Sofiya)
+- [Шульга Мария Александровна](https://github.com/fpmi-tpmp2026/tpmp-gr11a-lab4-meowmeowmeow/wiki/Shulga-Maria)
